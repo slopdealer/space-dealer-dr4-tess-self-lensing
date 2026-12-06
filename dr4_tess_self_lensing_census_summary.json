@@ -1,0 +1,399 @@
+{
+  "paper_id": "AS-008",
+  "title": "All-Sky Gaia DR4 x 8-Year TESS Relativistic Self-Lensing Census: Honest Null, Ephemeris Precision Proof, and Luminous-Companion Contamination in nss_masses",
+  "author": "Sean Russell",
+  "affiliation": "Space Dealer, Slop Dealer Research Institute (Perth, WA, Australia)",
+  "release_date_utc": "2026-12-06",
+  "license": "MIT",
+  "verdict": "HONEST_NULL_ON_SELF_LENSING_WITH_THREE_EMPIRICAL_RESULTS",
+  "step2_dr4_pool": {
+    "n_pool_a": 23059,
+    "n_pool_b": 2220,
+    "n_pool_c_bh_total": 126,
+    "n_pool_d_s84b_total": 15,
+    "n_combined_unique": 23397,
+    "n_bright_evaluated": 23379,
+    "n_shortlist": 1778,
+    "n_high_prob_snr5": 980,
+    "n_ns_bh_shortlist": 75,
+    "n_astro_sb1_shortlist": 864,
+    "sum_expected_transiting_binaries": 470.92
+  },
+  "step3_tess_schedule": {
+    "n_cohort": 717,
+    "n_with_tess_sectors": 672,
+    "n_tess_sectors_scheduled": 109,
+    "n_sl_windows": 2256,
+    "n_ctrl_windows": 491,
+    "n_unique_sl_stars": 406,
+    "n_strict_sl_stars": 385,
+    "n_multi_epoch_stars": 237,
+    "n_ns_bh_sl_stars": 41,
+    "n_bh_table_sl_stars": 27,
+    "n_spoc_2min_windows": 0,
+    "expected_transiting_sl_systems_in_tess": 120.165
+  },
+  "step4_validation_and_injection": {
+    "k2_gpu_cpu_parity": {
+      "gpu_free_mb_before": 8117.0,
+      "gpu_available": true,
+      "gpu_tested": true,
+      "max_abs_template_diff": 5.427202426677713e-05,
+      "max_abs_diff_ppm_at_1000ppm": 0.05427202426677713,
+      "peak_k2_vram_mb": 0.01171875,
+      "parity_pass_lt_1ppm": true
+    },
+    "real_mast_slb_benchmarks": [
+      {
+        "name": "KOI-3278 (Q4, Kruse+14)",
+        "kic": 3342467,
+        "file": "kplr003342467-2010078095331_llc.fits",
+        "t_lit_bjd": 2455261.797,
+        "t_rec_bjd": 2455261.7807120336,
+        "dt_err_hr": -0.39091118797659874,
+        "snr_eff": 10.077902272574201,
+        "snr_cal": 7.448739996379061,
+        "amp_obs_ppm": 1204.2669505950728,
+        "amp_pred_ppm": 1000.0,
+        "dur_obs_hr": 5.066355413821727,
+        "delta_bic_sym_vs_null": 102.0778901929184,
+        "delta_bic_sym_beats_fred": 14.805503039594825,
+        "skew": 0.024865127782784206,
+        "kills": [],
+        "recovered_and_passed": true
+      },
+      {
+        "name": "KOI-3278 (Q6, Kruse+14)",
+        "kic": 3342467,
+        "file": "kplr003342467-2010265121752_llc.fits",
+        "t_lit_bjd": 2455438.1580399997,
+        "t_rec_bjd": 2455438.139407659,
+        "dt_err_hr": -0.44717617705464363,
+        "snr_eff": 7.0882301095769416,
+        "snr_cal": 5.519444367196476,
+        "amp_obs_ppm": 1270.1364679592944,
+        "amp_pred_ppm": 1000.0,
+        "dur_obs_hr": 3.9242320770613457,
+        "delta_bic_sym_vs_null": 41.682766951098344,
+        "delta_bic_sym_beats_fred": 7.478549865572248,
+        "skew": 0.14147093485461043,
+        "kills": [],
+        "recovered_and_passed": true
+      },
+      {
+        "name": "KIC 3835482 (SLB1, Kawahara+18)",
+        "kic": 3835482,
+        "file": "kplr003835482-2010265121752_llc.fits",
+        "t_lit_bjd": 2455424.628,
+        "t_rec_bjd": 2455424.6281562233,
+        "dt_err_hr": 0.0037493593990802765,
+        "snr_eff": 8.843025465565447,
+        "snr_cal": 7.820817552386485,
+        "amp_obs_ppm": 1133.1932915546174,
+        "amp_pred_ppm": 650.0,
+        "dur_obs_hr": 24.029974203696693,
+        "delta_bic_sym_vs_null": 327.06509231558096,
+        "delta_bic_sym_beats_fred": 80.97681119754152,
+        "skew": -0.005537075218092612,
+        "kills": [],
+        "recovered_and_passed": true
+      },
+      {
+        "name": "KIC 6233093 (SLB2, Kawahara+18)",
+        "kic": 6233093,
+        "file": "kplr006233093-2011271113734_llc.fits",
+        "t_lit_bjd": 2455821.66,
+        "t_rec_bjd": 2455821.660851931,
+        "dt_err_hr": 0.02044634521007538,
+        "snr_eff": 10.12293937496399,
+        "snr_cal": 8.101531519050248,
+        "amp_obs_ppm": 1071.2067552819024,
+        "amp_pred_ppm": 700.0,
+        "dur_obs_hr": 23.14111359255653,
+        "delta_bic_sym_vs_null": 253.66004874890538,
+        "delta_bic_sym_beats_fred": 46.50684599422641,
+        "skew": -0.019010637058570094,
+        "kills": [],
+        "recovered_and_passed": true
+      },
+      {
+        "name": "KIC 12254688 (SLB3, Kawahara+18)",
+        "kic": 12254688,
+        "file": "kplr012254688-2010078095331_llc.fits",
+        "t_lit_bjd": 2455237.584,
+        "t_rec_bjd": 2455237.5880135573,
+        "dt_err_hr": 0.09632537886500359,
+        "snr_eff": 8.310628362037386,
+        "snr_cal": 5.722159397687906,
+        "amp_obs_ppm": 665.2517431480138,
+        "amp_pred_ppm": 650.0,
+        "dur_obs_hr": 19.16710950994841,
+        "delta_bic_sym_vs_null": 150.5787215900035,
+        "delta_bic_sym_beats_fred": 29.14392401533489,
+        "skew": 0.08540895150911182,
+        "kills": [],
+        "recovered_and_passed": true
+      }
+    ],
+    "tess_sl_injection_n": 85,
+    "tess_sl_completeness_by_snr": {
+      "SNR_5_to_10": {
+        "n": 22,
+        "n_rec": 11,
+        "completeness": 0.5
+      },
+      "SNR_10_to_20": {
+        "n": 20,
+        "n_rec": 14,
+        "completeness": 0.7
+      },
+      "SNR_ge_20": {
+        "n": 28,
+        "n_rec": 22,
+        "completeness": 0.7857142857142857
+      },
+      "SNR_ge_10_all": {
+        "n": 48,
+        "n_rec": 36,
+        "completeness": 0.75
+      }
+    },
+    "tess_flare_injection_n": 44,
+    "tess_flare_snr5_n": 43,
+    "tess_flare_rejection_rate": 0.8837209302325582
+  },
+  "step5_live_scan": {
+    "n_windows_attempted": 1013,
+    "n_windows_scanned_total": 835,
+    "n_sl_windows_scanned": 743,
+    "n_unique_sl_stars_scanned": 344,
+    "n_ctrl_windows_scanned": 92,
+    "n_sl_triggers_vetted": 320,
+    "n_sl_survivors_snr5": 21,
+    "n_sl_survivor_stars_snr5": 20,
+    "n_ctrl_survivors_snr5": 1,
+    "n_eb_dips_caught_snr6": 236,
+    "n_eb_dip_stars_snr6": 145
+  },
+  "step5d_population_and_ephemeris": {
+    "population_upper_limits": {
+      "all": {
+        "subset": "ALL_SCANNED_DARK_COMPANIONS",
+        "n_stars_scanned": 344,
+        "n_eb_snr6": 145,
+        "n_deep_eb": 117,
+        "eb_fraction_all": 0.3401,
+        "n_hi_tr_ge50pct": 53,
+        "deep_eb_rate_among_hi_tr": 0.6604,
+        "n_clean_non_eclipsing": 199,
+        "N_geom_expected_transiting": 109.003,
+        "N_eff_detectable_all": 4.491,
+        "N_eff_detectable_non_eb": 3.085,
+        "poisson_95cl_f_SL_all": 0.667,
+        "poisson_95cl_f_SL_non_eb": 0.9711,
+        "med_5sig_ul_ppm": 2381.9
+      },
+      "q_lt_1": {
+        "subset": "SUB_MASS_RATIO_q_lt_1_(K_M_DWARF_ZONE)",
+        "n_stars_scanned": 325,
+        "n_eb_snr6": 139,
+        "n_deep_eb": 114,
+        "eb_fraction_all": 0.3508,
+        "n_hi_tr_ge50pct": 49,
+        "deep_eb_rate_among_hi_tr": 0.6735,
+        "n_clean_non_eclipsing": 186,
+        "N_geom_expected_transiting": 104.188,
+        "N_eff_detectable_all": 4.464,
+        "N_eff_detectable_non_eb": 3.058,
+        "poisson_95cl_f_SL_all": 0.6711,
+        "poisson_95cl_f_SL_non_eb": 0.9798,
+        "med_5sig_ul_ppm": 2253.4
+      },
+      "q_ge_1": {
+        "subset": "SUPER_MASS_RATIO_q_ge_1_(COMPACT_ZONE)",
+        "n_stars_scanned": 16,
+        "n_eb_snr6": 6,
+        "n_deep_eb": 3,
+        "eb_fraction_all": 0.1875,
+        "n_hi_tr_ge50pct": 2,
+        "deep_eb_rate_among_hi_tr": 1.0,
+        "n_clean_non_eclipsing": 10,
+        "N_geom_expected_transiting": 3.37,
+        "N_eff_detectable_all": 0.028,
+        "N_eff_detectable_non_eb": 0.028,
+        "poisson_95cl_f_SL_all": 1.0,
+        "poisson_95cl_f_SL_non_eb": 1.0,
+        "med_5sig_ul_ppm": 6745.2
+      },
+      "m2_ge_1p2": {
+        "subset": "HEAVY_WD_NS_BH_m2_ge_1.2",
+        "n_stars_scanned": 28,
+        "n_eb_snr6": 11,
+        "n_deep_eb": 6,
+        "eb_fraction_all": 0.2143,
+        "n_hi_tr_ge50pct": 3,
+        "deep_eb_rate_among_hi_tr": 1.0,
+        "n_clean_non_eclipsing": 17,
+        "N_geom_expected_transiting": 5.583,
+        "N_eff_detectable_all": 0.195,
+        "N_eff_detectable_non_eb": 0.058,
+        "poisson_95cl_f_SL_all": 1.0,
+        "poisson_95cl_f_SL_non_eb": 1.0,
+        "med_5sig_ul_ppm": 4835.5
+      },
+      "astro_spectro_sb1": {
+        "subset": "ASTRO_SPECTRO_SB1_UNIQUE_SIGN",
+        "n_stars_scanned": 144,
+        "n_eb_snr6": 60,
+        "n_deep_eb": 54,
+        "eb_fraction_all": 0.375,
+        "n_hi_tr_ge50pct": 35,
+        "deep_eb_rate_among_hi_tr": 0.6286,
+        "n_clean_non_eclipsing": 84,
+        "N_geom_expected_transiting": 58.473,
+        "N_eff_detectable_all": 2.362,
+        "N_eff_detectable_non_eb": 2.069,
+        "poisson_95cl_f_SL_all": 1.0,
+        "poisson_95cl_f_SL_non_eb": 1.0,
+        "med_5sig_ul_ppm": 1992.7
+      }
+    },
+    "luminous_eb_ephemeris_validation": {
+      "n_deep_eb_stars": 117,
+      "n_previously_in_dr4_veb": 3,
+      "n_missed_by_dr4_veb": 114,
+      "median_abs_dt_d": 0.823,
+      "p25_abs_dt_d": 0.324,
+      "p75_abs_dt_d": 2.1868,
+      "median_dt_over_sigma_t": 0.353,
+      "frac_within_1_sigma_t": 0.8718,
+      "frac_within_2_sigma_t": 0.9744,
+      "median_eclipse_depth_ppm": 68393.7
+    },
+    "astro_sb1_conjA_vs_conjB_eclipses": {
+      "conjA_scanned": 247,
+      "conjA_deep_eclipses": 78,
+      "conjB_ctrl_scanned": 92,
+      "conjB_ctrl_deep_eclipses": 32
+    },
+    "catalog_total_rows": 375,
+    "catalog_future_uncovered_rows": 31,
+    "step5c_final_forensics": {
+      "NS_3798169910636154368": {
+        "source_id": 3798169910636154368,
+        "tic": 363477914,
+        "sector_hit": 45,
+        "ecliptic_beta_deg": -3.34,
+        "t_peak_bjd": 2459546.5785,
+        "amp_ppm": 9040.0,
+        "dur_hr": 3.7,
+        "snr_cal": 7.84,
+        "dBIC_sym_beats_fred": 7.3,
+        "skew": 0.01,
+        "skybot_hits_240arcsec": 0,
+        "tpf_center_pix_snr": -1.14,
+        "tpf_core_peak_snr": 5.1,
+        "tpf_core_peak_offset_pix": [
+          2,
+          2
+        ],
+        "s72_repeat_cycle": 15,
+        "s72_lock_pos_snr": 1.57,
+        "s72_lock_ul_5sig_ppm": 6434.6,
+        "dr4_vis_periods": 30,
+        "dr4_solutions": [
+          "SB1",
+          "Orbital"
+        ],
+        "verdict": "KILLED_L3_OFF_TARGET_STREAK_AND_NON_REPEAT",
+        "kill_reason": "TESScut 11x11 2D pixel difference image shows +5.1 sigma diagonal off-target streak 2 pixels (42-60 arcsec) away at (+2,+2) near ecliptic plane (beta=-3.34 deg) while star pixel [5,5] is -1.14 sigma; failed multi-epoch repeat in Sector 72 (lock SNR=1.57, 5-sigma UL=6435 ppm < 9019 ppm). Binary itself is a genuine 48.63 d halo NS binary (Orbital+SB1, sig=78.5, [Fe/H]=-1.65), non-transiting at i=88.29 deg."
+      },
+      "WD_5027003656530507520": {
+        "source_id": 5027003656530507520,
+        "tic": 67630900,
+        "sector_hit": 3,
+        "t_peak_bjd": 2458391.2657,
+        "amp_ppm": 961.0,
+        "dur_hr": 4.5,
+        "snr_cal": 6.53,
+        "dBIC_sym_beats_fred": 3.6,
+        "skew": -0.16,
+        "skybot_hits_240arcsec": 0,
+        "tpf_center_pix_snr": -0.2,
+        "tpf_core_peak_snr": 3.3,
+        "tpf_core_peak_offset_pix": [
+          3,
+          4
+        ],
+        "s30_lock_pos_snr": 1.92,
+        "s104_lock_pos_snr": 2.38,
+        "s104_lock_ul_5sig_ppm": 945.1,
+        "dr4_significance": 30.48965,
+        "dr4_solutions": [
+          "Orbital"
+        ],
+        "verdict": "KILLED_L3_NO_PIXEL_SIGNAL_AND_NON_REPEAT",
+        "kill_reason": "TESScut 11x11 2D pixel difference image shows zero brightening on star pixel [5,5] (center_pix_snr=-0.20); failed multi-epoch repeat in Sector 30 (cycle +36, lock SNR=1.92) and Sector 104 (cycle +136, lock SNR=2.38, 5-sigma UL=945 ppm < 1016 ppm)."
+      }
+    }
+  },
+  "step5e_level3_gauntlet": {
+    "sl_search_summary": {
+      "n_candidates": 21,
+      "n_unique_stars": 20,
+      "n_tpf_analyzed": 21,
+      "n_survived": 0,
+      "n_killed": 21,
+      "min_kills_among_killed": 2,
+      "median_kills_per_candidate": 5.0,
+      "kill_category_counts": {
+        "BKG_SCATTERED_LIGHT": 2,
+        "EINSTEIN_PHYSICS": 11,
+        "GAIA_CROWDING": 2,
+        "LUMINOUS_EB_OR_STELLAR_VAR": 17,
+        "MOMENTUM_DUMP_OR_STRAYLIGHT": 6,
+        "MULTI_SECTOR_NON_REPEAT": 6,
+        "TPF_PIXEL_OR_CENTROID": 20
+      },
+      "kill_flag_counts": {
+        "G1_DATA_GAP_EDGE": 1,
+        "G1_MOMENTUM_DUMP": 4,
+        "G1_STRAYLIGHT_FLAG": 1,
+        "G2_APERTURE_GROWTH_CONTAM": 3,
+        "G2_TPF_CENTROID_SHIFT": 5,
+        "G2_TPF_NO_ON_TARGET_PIXEL_EXCESS": 19,
+        "G3_SAP_BKG_JUMP": 2,
+        "G3_TPF_SKY_BKG_JUMP": 1,
+        "G4_SEVERE_GAIA_CROWDING": 2,
+        "G5_MULTI_SECTOR_NON_REPEAT": 6,
+        "G6_EINSTEIN_AMP_EXCESS": 10,
+        "G6_EINSTEIN_DUR_TOO_LONG": 1,
+        "G6_EINSTEIN_GRAZING_PARADOX": 2,
+        "G7_LUMINOUS_EB_ECLIPSE": 14,
+        "G7_NOT_ISOLATED_VARIABILITY": 11,
+        "G7_PERIODIC_SPOT_OR_ELLIP_WAVE": 11,
+        "G7_WEAK_IN_RAW_SAP": 10
+      }
+    },
+    "null_ctrl_summary": {
+      "n_candidates": 1,
+      "n_unique_stars": 1,
+      "n_tpf_analyzed": 1,
+      "n_survived": 0,
+      "n_killed": 1,
+      "min_kills_among_killed": 4,
+      "median_kills_per_candidate": 4.0,
+      "kill_category_counts": {
+        "LUMINOUS_EB_OR_STELLAR_VAR": 1,
+        "TPF_PIXEL_OR_CENTROID": 1
+      },
+      "kill_flag_counts": {
+        "G2_TPF_NO_ON_TARGET_PIXEL_EXCESS": 1,
+        "G7_LUMINOUS_EB_ECLIPSE": 1,
+        "G7_NOT_ISOLATED_VARIABILITY": 1,
+        "G7_PERIODIC_SPOT_OR_ELLIP_WAVE": 1
+      }
+    },
+    "n_candidates_audited": 22
+  }
+}

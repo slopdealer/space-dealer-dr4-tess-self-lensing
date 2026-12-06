@@ -1,0 +1,37 @@
+{
+  "title": "All-Sky Gaia DR4 x 8-Year TESS Relativistic Self-Lensing Census, Ephemeris Proof, and Luminous-Companion Contamination in nss_masses (AS-008)",
+  "upload_type": "dataset",
+  "description": "First all-sky Gaia DR4 x 8-year TESS (Sectors 1-109) relativistic self-lensing search across 23,379 edge-on dark-companion orbits (344 unique stars scanned across 743 conjunction windows plus 92 null-control windows). Reports an honest null on TESS self-lensing (0/21 Stage-1 brightening candidates survive a uniform 7-check Level-3 FITS TAN WCS pixel and Einstein-physics gauntlet; 0/1 null-control survives; 95% CL upper limit f_SL,95 < 66.7%), a live 117-star TESS calibration proof of Gaia DR4 J2017.5 ephemerides (median |dt| = 0.823 d, 87.2% within 1 sigma_T, 97.4% within 2 sigma_T), severe luminous K/M-dwarf eclipsing-binary contamination inside Gaia DR4 nss_masses (fluxratio <= 0.05: 114/117 = 97.4% missed by vari_eclipsing_binary, climbing to 66.0% at P_geom >= 50% and 77% at P_geom >= 75%), and a 375-star 2027-2030 TESS Cycle 9+ and PLATO conjunction ephemeris catalog. Published by Space Dealer, Slop Dealer Research Institute (https://slopdealer.com/research/papers/as-008/).",
+  "creators": [
+    {
+      "name": "Russell, Sean",
+      "affiliation": "Space Dealer, Slop Dealer Research Institute (Perth, WA, Australia)"
+    }
+  ],
+  "keywords": [
+    "Gaia DR4",
+    "TESS",
+    "relativistic self-lensing",
+    "nss_masses",
+    "eclipsing binaries",
+    "PLATO",
+    "Space Dealer",
+    "Slop Dealer Research Institute"
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "version": "1.0.0",
+  "publication_date": "2026-12-06",
+  "related_identifiers": [
+    {
+      "identifier": "https://slopdealer.com/research/papers/as-008/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://slopdealer.com/research/programs/astronomy/",
+      "relation": "isPartOf",
+      "scheme": "url"
+    }
+  ]
+}

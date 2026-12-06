@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this Gaia DR4 x TESS self-lensing census, ephemeris catalog, or nss_masses contamination audit, please cite this archive."
+title: "All-Sky Gaia DR4 x 8-Year TESS Relativistic Self-Lensing Census, Ephemeris Proof, and Luminous-Companion Contamination in nss_masses (AS-008)"
+type: dataset
+version: "1.0.0"
+date-released: "2026-12-06"
+license: "MIT"
+url: "https://slopdealer.com/research/papers/as-008/"
+authors:
+  - family-names: "Russell"
+    given-names: "Sean"
+    affiliation: "Space Dealer, Slop Dealer Research Institute (Perth, WA, Australia)"
+keywords:
+  - "Gaia DR4"
+  - "TESS"
+  - "self-lensing binaries"
+  - "eclipsing binaries"
+  - "PLATO"
