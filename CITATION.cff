@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this Gaia DR4 x TESS self-lensing census, ephemeris catalog, or nss_masses contamination audit, please cite this archive."
-title: "All-Sky Gaia DR4 x 8-Year TESS Relativistic Self-Lensing Census, Ephemeris Proof, and Luminous-Companion Contamination in nss_masses (AS-008)"
+title: "8-year TESS self-lensing search of Gaia DR4 dark-companion orbits: a null result, an ephemeris test, and eclipsing low-mass companions in nss_masses (AS-008)"
 type: dataset
 version: "1.0.0"
 date-released: "2026-12-06"
