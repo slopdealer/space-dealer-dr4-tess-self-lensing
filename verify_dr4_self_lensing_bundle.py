@@ -39,7 +39,7 @@ eb = data["step5d_population_and_ephemeris"]["luminous_eb_ephemeris_validation"]
 check(eb["n_deep_eb_stars"] == 117 and eb["n_missed_by_dr4_veb"] == 114, "117 deep EBs verified; 114/117 (97.4%) missed by DR4 vari_eclipsing_binary")
 
 hits = []
-for f in HERE.rglob("*"):
+for f in [q for q in HERE.rglob("*") if ".git" not in q.parts]:
     if f.is_file() and f.suffix.lower() in (".md", ".json", ".csv", ".cff", ".py") and f.name != pathlib.Path(__file__).name:
         txt = f.read_text(encoding="utf-8")
         for bad in FORBIDDEN:
@@ -47,7 +47,7 @@ for f in HERE.rglob("*"):
                 hits.append((f.name, bad))
 check(len(hits) == 0, f"Public path & codename hygiene scan (hits={hits})")
 
-total_mb = sum(f.stat().st_size for f in HERE.rglob("*") if f.is_file()) / (1024 * 1024)
+total_mb = sum(f.stat().st_size for f in [q for q in HERE.rglob("*") if ".git" not in q.parts] if f.is_file()) / (1024 * 1024)
 check(total_mb < 6.0, f"Bundle size < 6 MB ({total_mb:.2f} MB)")
 
 print(f"Checks passed: {checks} | Errors: {len(errors)}")
